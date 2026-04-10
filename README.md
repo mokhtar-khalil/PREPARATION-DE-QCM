@@ -88,5 +88,92 @@ A) Loi Beta.
 B) Loi Gamma.
 C) Loi de Student.
 
-Prends ton temps pour répondre (ex: 1A, 2C, 3B...). Je te ferai une correction hyper détaillée pour chaque erreur afin qu'on puisse passer au thème suivant.
+
+
+Palier 1 : Combinatoire & Variables Aléatoires (Questions 1-7)
+Q1. Vous devez choisir un sous-comité de 3 personnes parmi 10 employés. Combien de combinaisons différentes sont possibles ?
+A) 30
+B) 120
+C) 720
+Q2. Soit $X$ une variable aléatoire suivant une loi Uniforme sur l'intervalle $[0, 10]$. Quelle est sa variance ?
+A) 8.33 ($100/12$)
+B) 5
+C) 25
+Q3. Si $E[X] = 5$, que vaut l'espérance de la variable $Y = 3X + 4$ ?
+A) 15
+B) 19
+C) 9
+Q4. La fonction de répartition (CDF) d'une variable aléatoire continue $X$ représente :
+A) $P(X = x)$
+B) $P(X \le x)$
+C) $P(X > x)$
+Q5. Dans une distribution de Poisson de paramètre $\lambda = 4$, quel est l'écart-type ?
+A) 4
+B) 16
+C) 2
+Q6. Deux variables $X$ et $Y$ ont une covariance nulle. Cela implique-t-il nécessairement qu'elles sont indépendantes ?
+A) Oui
+B) Non
+Q7. Quelle distribution est souvent utilisée pour modéliser le temps entre deux arrivées successives dans un processus de Poisson ?
+A) Loi Gamma
+B) Loi Exponentielle
+C) Loi de Pareto
+
+Palier 2 : Estimation & Échantillonnage (Questions 8-14)
+Q8. Quelle est la propriété d'un estimateur dont l'espérance est égale à la valeur réelle du paramètre qu'il cherche à estimer ?
+A) Convergence
+B) Efficacité
+C) Absence de biais (Unbiasedness)
+Q9. L'erreur standard (Standard Error) de la moyenne diminue si :
+A) La taille de l'échantillon ($n$) augmente.
+B) La variance de la population augmente.
+C) Le niveau de confiance diminue.
+Q10. Dans le cadre d'un Maximum Likelihood Estimation (MLE), on cherche à maximiser :
+A) La probabilité des paramètres sachant les données.
+B) La probabilité des données sachant les paramètres.
+C) L'erreur quadratique moyenne.
+Q11. Le test de Shapiro-Wilk est couramment utilisé pour vérifier :
+A) L'égalité des variances.
+B) La normalité d'une distribution.
+C) L'absence d'autocorrélation.
+Q12. Quelle distribution suit le carré d'une variable aléatoire normale centrée réduite ($Z^2$) ?
+A) Loi de Student (t)
+B) Loi du Chi-deux ($\chi^2$) à 1 degré de liberté
+C) Loi de Fisher (F)
+Q13. En régression, le coefficient de détermination $R^2$ représente :
+A) La part de la variance de la variable dépendante expliquée par le modèle.
+B) La corrélation directe entre $X$ et $Y$.
+C) La probabilité que les coefficients soient non nuls.
+Q14. Si vous effectuez 100 tests d'hypothèses indépendants à un seuil $\alpha = 0.05$ alors qu'aucune relation n'existe, combien de "faux positifs" (Erreurs de Type I) vous attendez-vous à trouver en moyenne ?
+A) 0
+B) 5
+C) 50
+
+Palier 3 : Probabilités Appliquées au Risque (Questions 15-20)
+Q15. Qu'est-ce que l'inégalité de Tchebychev permet d'estimer ?
+A) La borne supérieure de la probabilité qu'une variable s'écarte de sa moyenne de plus de $k$ écarts-types.
+B) La valeur exacte de la médiane pour une loi asymétrique.
+C) La corrélation entre deux variables non linéaires.
+Q16. Dans un modèle de régression logistique, la fonction "Logit" est le logarithme :
+A) Des probabilités ($P$).
+B) Des chances ou rapports de probabilités (Odds, $P / (1-P)$).
+C) De la variance résiduelle.
+Q17. La distribution de Pareto est célèbre en finance car elle permet de modéliser :
+A) Des événements très fréquents et de faible impact.
+B) Des "queues épaisses" (Fat tails) où une petite minorité d'événements cause la majorité des impacts.
+C) Une symétrie parfaite autour de la moyenne.
+Q18. Si $X$ suit une loi Log-normale, cela signifie que :
+A) $log(X)$ suit une loi Normale.
+B) $exp(X)$ suit une loi Normale.
+C) $X$ suit une loi de Poisson transformée.
+Q19. Qu'est-ce qu'une "P-value ajustée" (comme la correction de Bonferroni) cherche à contrôler ?
+A) L'inflation du risque d'erreur de Type I lors de tests multiples.
+B) Le biais de sélection des données.
+C) La multicolinéarité entre les variables.
+Q20. Dans un processus de marche aléatoire (Random Walk) simple, la variance de la position après $t$ pas est proportionnelle à :
+A) $t$
+B) $\sqrt{t}$
+C) $t^2$
+
+
 
